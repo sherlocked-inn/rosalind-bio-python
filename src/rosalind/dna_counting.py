@@ -28,3 +28,5 @@ if __name__ == "__main__":
     print(count_dna(dataset))
 
     # print(count_dna(ss)) 
+
+#check
