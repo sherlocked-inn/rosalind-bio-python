@@ -1,0 +1,13 @@
+=== Test run: 2026-12-04 01:28:52 ===
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/sherlock/Projects/rosalind-bio-python/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/sherlock/Projects
+collecting ... collected 3 items
+
+rosalind-bio-python/tests/test_dna.py::test_count_dna PASSED             [ 33%]
+rosalind-bio-python/tests/test_dna.py::test_compare_funcs PASSED         [ 66%]
+rosalind-bio-python/tests/test_rna.py::test_rna PASSED                   [100%]
+
+============================== 3 passed in 0.02s ===============================
+
