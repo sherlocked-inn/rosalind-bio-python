@@ -13,4 +13,4 @@ rosalind_*.txt
 .pytest_cache/
 .ruff_cache/
 
-.log
+*.log

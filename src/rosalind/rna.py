@@ -1,6 +1,8 @@
 def rna(sample):
-    if sample.isascii():
-        return sample.upper().replace("T", "U")
+    clean = sample.strip().upper()
+    if not set(clean) <= {"A","C","G","T"}:
+        raise ValueError("Invalid DNA sequence!")
+    return clean.replace("T", "U")
 
 if __name__ == "__main__":
 
